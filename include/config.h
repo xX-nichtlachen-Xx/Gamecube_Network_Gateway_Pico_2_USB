@@ -46,7 +46,7 @@
  *     4     CLK      console -> Pico   EXI_PIN_CLK  GP3     5
  *     6     DO       console -> Pico   EXI_PIN_MOSI GP2     4
  *     9     DI       Pico -> console   EXI_PIN_MISO GP5     7  (33..100 ohm)
- *     3     INT      Pico -> console   EXI_PIN_INT  GP6     9  (open drain)
+ *     3     INT      Pico -> console   EXI_PIN_INT  GP7     10 (open drain)
  *     1     EXTIN    tie to GND at the connector
  *  2,11,12  GND      common ground                         3, 8
  *
@@ -71,7 +71,7 @@
 #define EXI_PIN_MISO 5
 #endif
 #ifndef EXI_PIN_INT
-#define EXI_PIN_INT 6
+#define EXI_PIN_INT 7
 #endif
 
 /* ---- Speed ----------------------------------------------------------------

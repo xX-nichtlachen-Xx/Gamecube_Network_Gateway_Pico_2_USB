@@ -73,13 +73,13 @@ Serial Port 1 is on the underside of the console. The bus is 3.3 V, so no level 
 |         4 | CLK    | GP3    |        5 | console to Pico | up to 27 MHz                   |
 |         6 | DO     | GP2    |        4 | console to Pico | MOSI                           |
 |         9 | DI     | GP5    |        7 | Pico to console | MISO, 33 or 47 ohm in series   |
-|         3 | INT    | GP6    |        9 | Pico to console | open drain, active low         |
+|         3 | INT    | GP7    |       10 | Pico to console | open drain, active low         |
 |         1 | EXTIN  | -      |        - | -               | tie to GND at the connector    |
 | 2, 11, 12 | GND    | GND    |     3, 8 | -               | all of them if you can         |
 |      7, 8 | 3.3 V  | -      |        - | -               | not connected, see power below |
 |         5 | 12 V   | -      |        - | -               | **never connect**              |
 
-All five signals sit on pins 3 to 9 of one header row. Pins are set in
+All signals and ground sit on pins 3 to 10 of one header row. Pins are set in
 [include/config.h](include/config.h). Any GPIO 0–22 or 26–28 works, but
 **CLK must be an odd GPIO**: the firmware counts clock edges with a PWM
 slice, and only odd pins are PWM counter inputs.
