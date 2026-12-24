@@ -1,0 +1,19 @@
+.pio/
+.build_host/
+.vscode/
+# Left over from the Wi-Fi version; holds a password if it still exists
+include/wifi_credentials.h
+
+# Firmware images are built locally, not published
+*.bin
+*.elf
+*.uf2
+
+# Derived from a commercial game: keep local, never publish
+docs/mkdd-pal-symbols.txt
+docs/sdk-eth-driver.md
+test/test_official_replay/
+
+# CMake build directories
+build/
+build-*/
